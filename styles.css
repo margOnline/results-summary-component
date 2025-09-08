@@ -109,11 +109,11 @@ h3 {
 .result-wrapper p {
   font-size: 1rem;
 }
-.summary {
+.summary-wrapper {
   background-color: var(--white);
   color: var(--dark-gray-blue);
 }
-.summary h2 {
+.summary-wrapper h2 {
   margin-inline-start: 1.5rem;
 }
 .reaction {
