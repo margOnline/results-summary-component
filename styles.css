@@ -59,6 +59,7 @@ tr {
 td {
   padding: 1.125rem;
   margin-block-end: 1rem;
+  font-size: 1rem;
 }
 td:first-child {
   border-radius: 1rem 0 0 1rem;
@@ -88,9 +89,6 @@ h3 {
   margin-bottom: 1rem;
 }
 .score {
-  display: flex;
-  flex-direction: column;
-  justify-items: center;
   width: 140px;
   height: 140px;
   margin: 2rem auto 1rem;
@@ -160,10 +158,43 @@ button {
   cursor: pointer;
   transition: background 0.3s ease;
 }
-button:hover {
+button:hover,
+button:focus {
   background: linear-gradient(
     to bottom,
     var(--light-slate-blue),
     var(--light-royal-blue)
   );
+}
+
+@media (min-width: 600px) {
+  main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 899px;
+    border-radius: 1.25rem;
+  }
+  .result-wrapper {
+    border-radius: 1.25rem;
+    .score {
+      margin-block-end: 3rem;
+    }
+    p {
+      width: 80%;
+      margin-inline: auto;
+    }
+  }
+  .summary-wrapper {
+    border-radius: 0 1.25rem 1.25rem 0;
+  }
+}
+
+@media (min-width: 780px) {
+  main {
+    max-width: 960px;
+  }
+  .result-wrapper > p {
+    width: 60%;
+  }
 }
