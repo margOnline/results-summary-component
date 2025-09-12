@@ -119,30 +119,30 @@ h3 {
 .reaction {
   background-color: var(--red-50);
   background-image: url('/assets/images/icon-reaction.svg');
-  td:first-child {
-    color: var(--red-400);
-  }
+}
+.reaction td:first-child {
+  color: var(--red-400);
 }
 .memory {
   background-color: var(--yellow-50);
   background-image: url('/assets/images/icon-memory.svg');
-  td:first-child {
-    color: var(--yellow-400);
-  }
+}
+.memory td:first-child {
+  color: var(--yellow-400);
 }
 .verbal {
   background-color: var(--green-50);
   background-image: url('/assets/images/icon-verbal.svg');
-  td:first-child {
-    color: var(--green-500);
-  }
+}
+.verbal td:first-child {
+  color: var(--green-500);
 }
 .visual {
   background-color: var(--blue-50);
   background-image: url('/assets/images/icon-visual.svg');
-  td:first-child {
-    color: var(--blue-800);
-  }
+}
+.visual td:first-child {
+  color: var(--blue-800);
 }
 td span {
   color: var(--gray-blue);
@@ -165,6 +165,8 @@ button:focus {
     var(--light-slate-blue),
     var(--light-royal-blue)
   );
+  border: none;
+  padding-block: 1.125rem;
 }
 
 @media (min-width: 600px) {
@@ -180,10 +182,10 @@ button:focus {
     .score {
       margin-block-end: 3rem;
     }
-    p {
-      width: 80%;
-      margin-inline: auto;
-    }
+  }
+  .result-wrapper p {
+    width: 80%;
+    margin-inline: auto;
   }
   .summary-wrapper {
     border-radius: 0 1.25rem 1.25rem 0;

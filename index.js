@@ -1,19 +1,16 @@
 const summaryTable = document.querySelector('table')
 const resultElement = document.querySelector('.score')
 
-function renderDynamicData() {
-  fetch('./data.json')
-    .then((res) => {
-      if (!res.ok) {
-        return console.log('Something went wrong.')
-      }
+async function renderDynamicData() {
+  try {
+    const response = await fetch('./data.json')
+    const data = await response.json()
 
-      return res.json()
-    })
-    .then((data) => {
-      renderSummaryTable(data)
-      renderScore(data)
-    })
+    renderSummaryTable(data)
+    renderScore(data)
+  } catch (error) {
+    console.error('Something went wrong: ', error)
+  }
 }
 function renderScore(data) {
   const pElement = document.createElement('p')
